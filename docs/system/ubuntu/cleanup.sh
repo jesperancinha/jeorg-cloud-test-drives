@@ -196,6 +196,39 @@ discover_directories() {
     add_candidate "Chromium cache" \
         "$HOME_DIR/.cache/chromium"
 
+    add_candidate "Local CLion2026" \
+    "$HOME_DIR/.local/share/JetBrains/CLion2026.3"
+
+    add_candidate "Local DataGrip2026.2" \
+    "$HOME_DIR/.local/share/JetBrains/DataGrip2026.2"
+
+    add_candidate "Local DataGrip2026.3" \
+    "$HOME_DIR/.local/share/JetBrains/DataGrip2026.3"
+
+    add_candidate "Local GoLand2026.3" \
+    "$HOME_DIR/.local/share/JetBrains/GoLand2026.3"
+
+    add_candidate "Local IntelliJIdea2026.3" \
+    "$HOME_DIR/.local/share/JetBrains/IntelliJIdea2026.3"
+
+    add_candidate "Local PhpStorm2026.3" \
+    "$HOME_DIR/.local/share/JetBrains/PhpStorm2026.3"
+
+    add_candidate "Local PyCharm2026.3" \
+    "$HOME_DIR/.local/share/JetBrains/PyCharm2026.3"
+
+    add_candidate "Local Rider2026.3" \
+    "$HOME_DIR/.local/share/JetBrains/Rider2026.3"
+
+    add_candidate "Local RubyMine2026.3" \
+    "$HOME_DIR/.local/share/JetBrains/RubyMine2026.3"
+
+    add_candidate "Local RustRover2026.3" \
+    "$HOME_DIR/.local/share/JetBrains/RustRover2026.3"
+
+    add_candidate "Local WebStorm2026.3" \
+    "$HOME_DIR/.local/share/JetBrains/WebStorm2026.3"
+
   # ------------------------------------------
     # JetBrains IDE caches (one entry per IDE)
     # ------------------------------------------
